@@ -255,10 +255,6 @@ class MobileGestures {
         ]);
     }
 
-    // Rotate device
-    static async rotate(orientation = 'LANDSCAPE') {
-        await browser.setOrientation(orientation);
-    }
 }
 
 module.exports = MobileGestures;
